@@ -8,7 +8,7 @@ See the GitLab CLI docs for [issues](https://docs.gitlab.com/cli/issue/list/) an
 
 ## Install
 
-Check that `ms --health --summary` shows plugin API 0.3, then run
+Check that `ms --health --summary` shows plugin API 0.5, then run
 
 ```fish
 ms --install-plugin mitos-editor/gitlab.ms
